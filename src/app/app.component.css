@@ -1,0 +1,67 @@
+* {
+  margin: 0px;
+  padding: 0px;
+
+}
+
+
+.btn {
+  width: 100px;
+  height: 65px;
+  border-radius: 50%;
+  border: 1px solid black;
+  color: #fff;
+  font-size: 15px;
+  margin: 10px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.bgRed {
+  background-color: red;
+}
+
+.bgBlack {
+  background-color: black;
+}
+
+.bgGreen {
+  background-color: green;
+}
+
+.btn:hover {
+  border: 1px solid white;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+}
+
+#counter {
+  background-color: gray;
+  width: 100px;
+  font-size: 40px;
+  border-radius: 20px;
+  margin: auto;
+  margin-bottom: 30px;
+  border: 1px solid black
+}
+#counter:hover{
+    border: 1px solid white;
+}
+
+.mainDiv {
+  border-radius: 20px;
+  text-align: center;
+  height: 50%;
+  border: 1px solid #ccc;
+  padding: 50px;
+  width: 50%;
+  margin: auto;
+ box-sizing: border-box;
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.1); 
+  box-shadow: 0 6px 20px rgba(120, 80, 50, 0.5); 
+  transition: all 0.3s ease;
+}
+.mainDiv:hover {
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+
+}
